@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://ci1k7m8h6rplw"]
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_xr3qy"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_5dgyb"]
+size = Vector2(0.5, 1)
+
+[node name="Node3D" type="Node3D" unique_id=1948051913]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=610030574]
+amount = 1
+transform_align = 4
+transform_align_axis = 1
+process_material = SubResource("ParticleProcessMaterial_xr3qy")
+draw_pass_1 = SubResource("QuadMesh_5dgyb")
